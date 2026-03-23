@@ -1,0 +1,169 @@
+[
+  {
+    "name": "Azure Coral",
+    "kind": "Producer",
+    "calories_needed": 0,
+    "calories_provided": 4200,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [],
+    "eaten_by": []
+  },
+  {
+    "name": "Meadow Weed",
+    "kind": "Producer",
+    "calories_needed": 0,
+    "calories_provided": 5100,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [],
+    "eaten_by": []
+  },
+  {
+    "name": "Orange Drifter Sponge",
+    "kind": "Producer",
+    "calories_needed": 0,
+    "calories_provided": 4200,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [],
+    "eaten_by": []
+  },
+  {
+    "name": "Aspen Trout",
+    "kind": "Animal",
+    "calories_needed": 3300,
+    "calories_provided": 2600,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [
+      "Meadow Weed",
+      "Yellow Grouper"
+    ],
+    "eaten_by": []
+  },
+  {
+    "name": "Flat Pilgrim Crab",
+    "kind": "Animal",
+    "calories_needed": 3950,
+    "calories_provided": 4100,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [
+      "Meadow Weed",
+      "Orange Drifter Sponge"
+    ],
+    "eaten_by": []
+  },
+  {
+    "name": "Marble Meat Worm",
+    "kind": "Animal",
+    "calories_needed": 3100,
+    "calories_provided": 2100,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [
+      "Flat Pilgrim Crab",
+      "Spiral Sea Slug",
+      "Rogue Clownfish",
+      "Velvet Mussel"
+    ],
+    "eaten_by": []
+  },
+  {
+    "name": "Spiral Sea Slug",
+    "kind": "Animal",
+    "calories_needed": 2500,
+    "calories_provided": 2300,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [
+      "Meadow Weed",
+      "Azure Coral"
+    ],
+    "eaten_by": []
+  },
+  {
+    "name": "Yellow Grouper",
+    "kind": "Animal",
+    "calories_needed": 3000,
+    "calories_provided": 4550,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [
+      "Spiral Sea Slug",
+      "Marble Meat Worm",
+      "Velvet Mussel"
+    ],
+    "eaten_by": []
+  },
+  {
+    "name": "Rogue Clownfish",
+    "kind": "Animal",
+    "calories_needed": 3500,
+    "calories_provided": 2900,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [
+      "Meadow Weed",
+      "Orange Drifter Sponge",
+      "Azure Coral"
+    ],
+    "eaten_by": []
+  },
+  {
+    "name": "Velvet Mussel",
+    "kind": "Animal",
+    "calories_needed": 1800,
+    "calories_provided": 1500,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [
+      "Azure Coral"
+    ],
+    "eaten_by": []
+  },
+  {
+    "name": "Giant Octopus",
+    "kind": "Animal",
+    "calories_needed": 4050,
+    "calories_provided": 3600,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [
+      "Flat Pilgrim Crab",
+      "Spire Swordfish",
+      "Aspen Trout",
+      "Yellow Grouper",
+      "Sling Sea Turtle"
+    ],
+    "eaten_by": []
+  },
+  {
+    "name": "Sling Sea Turtle",
+    "kind": "Animal",
+    "calories_needed": 1200,
+    "calories_provided": 1750,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [
+      "Spiral Sea Slug",
+      "Velvet Mussel"
+    ],
+    "eaten_by": []
+  },
+  {
+    "name": "Spire Swordfish",
+    "kind": "Animal",
+    "calories_needed": 2600,
+    "calories_provided": 2800,
+    "depth_range": "31-40",
+    "temperature_range": "23.8-27.0",
+    "food_sources": [
+      "Azure Coral",
+      "Spiral Sea Slug",
+      "Marble Meat Worm"
+    ],
+    "eaten_by": []
+  }
+]
